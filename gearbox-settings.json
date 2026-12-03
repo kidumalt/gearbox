@@ -1,0 +1,60 @@
+{
+ "app": "gearbox-revision",
+ "version": 4,
+ "note": "Private limits file. Keep in OneDrive. Do not upload to GitHub.",
+ "settings": {
+  "ak1": {
+   "min": 0.13,
+   "max": 0.22
+  },
+  "ak2": {
+   "min": 0.32,
+   "max": 0.42
+  },
+  "ak3": {
+   "min": 0.19,
+   "max": 0.42
+  },
+  "slice": 0.05,
+  "abTarget": 106.0,
+  "abTol": 0.05,
+  "cdTol": 0.5,
+  "nom": {
+   "a": 12,
+   "b": 3.1,
+   "g": 8.8,
+   "c": 5.3,
+   "d": 5,
+   "z": [
+    8,
+    6,
+    2,
+    2,
+    11.5,
+    4.1
+   ]
+  },
+  "x": {
+   "lo": 0.14,
+   "hi": 0.18,
+   "nom": 0.3
+  },
+  "y": {
+   "lo": 0.04,
+   "hi": 0.08,
+   "nom": 0.35
+  },
+  "z": {
+   "lo": 0.04,
+   "hi": 0.08
+  },
+  "coupling": {
+   "min": 9,
+   "max": 11.5
+  },
+  "th": {
+   "min": 0.21,
+   "max": 0.36
+  }
+ }
+}
